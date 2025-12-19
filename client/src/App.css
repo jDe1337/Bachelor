@@ -1,0 +1,104 @@
+.App {
+  text-align: center;
+  font-family: Arial, sans-serif;
+  padding: 0 20px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.App-header {
+  background-color: #333;
+  padding: 20px 0;
+  color: white;
+  margin-bottom: 40px;
+  border-radius: 5px;
+}
+
+main {
+  padding: 20px 0;
+}
+
+h1 {
+  font-size: 2.5em;
+  font-weight: 300;
+}
+
+h2 {
+  font-size: 1.8em;
+  color: #555;
+  margin-bottom: 30px;
+  border-bottom: 2px solid #eee;
+  padding-bottom: 10px;
+  text-align: left;
+}
+
+.store-layout {
+  display: flex;
+  gap: 30px;
+  align-items: flex-start; 
+}
+
+.product-section {
+  flex-grow: 1;
+}
+
+.cart-aside {
+  width: 300px; 
+  position: sticky;
+  top: 20px; 
+  padding: 20px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  background-color: #f9f9f9;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+}
+
+.cart-list {
+  list-style: none;
+  padding: 0;
+  margin-top: 15px;
+}
+
+.cart-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 8px 0;
+  border-bottom: 1px dashed #ccc;
+  font-size: 0.9em;
+}
+
+.item-details {
+    flex-grow: 1;
+}
+
+.item-controls {
+    display: flex;
+    gap: 5px;
+    align-items: center;
+}
+
+.quantity-btn, .remove-btn {
+    padding: 2px 8px;
+    border: 1px solid #ccc;
+    background: #fff;
+    cursor: pointer;
+    border-radius: 3px;
+    font-size: 0.9em;
+}
+
+.remove-btn {
+    color: red;
+    border-color: red;
+}
+
+.checkout-button {
+    width: 100%;
+    padding: 10px;
+    margin-top: 15px;
+    background-color: #28a745; 
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
